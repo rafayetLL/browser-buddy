@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browser Buddy POC</title>
+    <style>
+      :root{
+        --bg-1:#e9fde6;
+        --bg-2:#dffbe9;
+        --bg-3:#efeaff;
+        --primary:#6f5aff;
+        --primary-600:#5b47f2;
+        --accent:#8b5cf6;
+        --lime:#b3f27a;
+        --text:#0f172a;
+        --muted:#64748b;
+        --card:#ffffffcc;
+        --shadow:0 10px 25px rgba(31,38,135,0.15);
+      }
+      html,body,#root{height:100%;}
+      body{
+        margin:0;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        color:var(--text);
+        background:
+          radial-gradient(1200px 600px at 10% -10%, var(--bg-3), transparent 60%),
+          radial-gradient(900px 500px at 90% 10%, var(--bg-2), transparent 55%),
+          linear-gradient(180deg, var(--bg-1), #ffffff);
+      }
+      .card{
+        background:var(--card);
+        backdrop-filter:saturate(160%) blur(6px);
+        box-shadow:var(--shadow);
+      }
+      .btn{
+        cursor:pointer; border:none; border-radius:12px; padding:12px 20px; color:#fff;
+        background:linear-gradient(135deg, var(--primary), var(--accent));
+        box-shadow:0 6px 16px rgba(111,90,255,0.25);
+        transition:transform .08s ease, box-shadow .2s ease;
+      }
+      .btn:hover{ transform:translateY(-1px); box-shadow:0 10px 22px rgba(111,90,255,0.32); }
+      .btn:disabled{ opacity:.6; cursor:not-allowed; }
+      .btn-outline{ background:#fff; color:var(--primary); border:2px solid var(--primary); }
+      .chip{ display:inline-block; padding:4px 10px; border-radius:999px; background:#f1f5f9; color:#334155; font-size:12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+  </html>
+
+
